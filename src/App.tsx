@@ -33,7 +33,7 @@ type ProjectCard = {
   name: string
   oneLiner: string
   details: string
-  repo: string
+  repo?: string
 }
 
 const sections: Section[] = [
@@ -41,14 +41,14 @@ const sections: Section[] = [
     id: 'about',
     number: '01',
     title: 'WHO I AM',
-    body: "I'm a software engineer who enjoys turning ambitious ideas into systems that scale. From AI-powered healthcare to distributed infrastructure and enterprise logistics, I've always been drawn to problems where architecture matters as much as implementation.",
+    body: 'Software engineer building production backend and applied AI workflows, from architecture through deployment. Shipped a greenfield logistics automation platform and a guarded email-to-system AI workflow handling 60K–100K replies monthly, alongside measurable performance and reliability improvements. Open to software, applied AI, and forward-deployed roles in Bengaluru or remote from India.',
     button: 'Continue the Journey',
   },
   {
     id: 'experience',
     number: '02',
     title: 'Experience',
-    body: 'Every role added another layer to how I think about engineering. From leading teams to building production systems, each experience shaped the way I approach architecture, collaboration, and solving problems at scale.',
+    body: 'Built production logistics software at Maersk, coordinated healthcare AI delivery at Science to People, and progressed from engineering intern to CTO at Project Human City.',
     button: 'Explore Experience',
   },
   {
@@ -84,6 +84,26 @@ const featuredProjects: ProjectCard[] = [
     details:
       'Four-layer cost reduction via exact cache, semantic cache with pgvector, prompt compression, and cost-aware model routing with automatic escalation.',
     repo: 'distill',
+  },
+  {
+    name: 'VEDA',
+    oneLiner: 'An assistive system that turns computer vision into tactile and audio guidance for blind and deafblind users.',
+    details:
+      'Maps vision results to a tactile display and audio cues (React Native, NFC). Currently in prototyping and user validation, not a shipped product.',
+  },
+  {
+    name: 'Recall',
+    oneLiner: 'A RAG pipeline whose retrieval and generation are evaluated separately, with a regression gate.',
+    details:
+      'Hybrid BM25 + vector retrieval, cited answers, and metrics for hit-rate, MRR, correctness, faithfulness and abstention, so a quality drop points to the stage that broke.',
+    repo: 'recall-eval',
+  },
+  {
+    name: 'Toolloop',
+    oneLiner: 'A tool-calling agent loop built to fail safely.',
+    details:
+      'Argument validation before execution, timeouts, bounded retries with backoff, a circuit breaker, a step budget, and tool output fenced as untrusted data. Each behaviour has a test.',
+    repo: 'toolloop',
   },
   {
     name: 'Ledger',
@@ -397,10 +417,6 @@ function App() {
             </button>
           ))}
         </nav>
-
-        <button className="cta-button" onClick={() => handleNavClick(sections.length - 1)}>
-          Get in touch
-        </button>
       </header>
 
       <main className="scene-shell" ref={sceneRef}>
@@ -428,6 +444,7 @@ function App() {
                         <>
                           <p className="section-number trickle-line">{section.number}</p>
                           <h1 className="trickle-line about-hero-title">Swayam Pendgaonkar</h1>
+                          <p className="section-copy trickle-line">Software Engineer · Applied AI · Bengaluru / India remote</p>
                           <p className="section-copy trickle-line">{section.body}</p>
                           <button className="section-button trickle-line" onClick={() => openHash('#/about')}>
                             {section.button}
@@ -438,8 +455,9 @@ function App() {
                           <p className="section-number trickle-line">01A</p>
                           <h1 className="trickle-line">My Philosophy</h1>
                           <p className="section-copy trickle-line">
-                            I don't believe software ends at writing code. Great products emerge when
-                            engineering, product thinking, and user experience work together.
+                            I build production software for operational workflows: backend services,
+                            data pipelines, and AI-assisted processes. I like owning the path from
+                            understanding the problem through implementation and production reliability.
                           </p>
                           <button className="section-button trickle-line" onClick={() => openHash('#/about/01b')}>
                             Next
@@ -462,8 +480,9 @@ function App() {
                           <p className="section-number trickle-line">01C</p>
                           <h1 className="trickle-line">Today</h1>
                           <p className="section-copy trickle-line">
-                            Currently building enterprise-scale backend systems at Maersk while continuously
-                            exploring distributed systems, cloud infrastructure, and applied AI.
+                            Building production systems at Maersk. Phase 1 of a greenfield workflow
+                            automation platform is live; projected savings remain forecasts, not realized
+                            results. My focus is measurable performance, reliability, and safe AI integration.
                           </p>
                           <button className="section-button trickle-line" onClick={() => openHash('#/')}>
                             Return to Departure
@@ -490,12 +509,14 @@ function App() {
                           <p className="section-number trickle-line">02A</p>
                           <h1 className="trickle-line">Maersk</h1>
                           <p className="section-copy trickle-line">
-                            Associate Software Engineer. Building enterprise logistics systems serving
-                            operations across multiple countries.
+                            Associate Software Engineer (Jul 2025–Present). Sole engineer for a greenfield
+                            process-automation platform; Phase 1 is in production and Phase 2 is planned.
+                            Savings estimates are forecasts, not realized results.
                           </p>
                           <p className="section-copy trickle-line">
-                            Focused on backend architecture, Java migration, Kubernetes, production
-                            reliability, and developer productivity.
+                            Shipped an email-to-system AI workflow handling 60K–100K replies monthly;
+                            improved a high-frequency SQL query from 52 ms to 0.35 ms; built a module
+                            processing 1M+ records per run; improved data availability from 90% to 98%.
                           </p>
                           <button
                             className="section-button trickle-line"
@@ -592,8 +613,9 @@ function App() {
                           <p className="section-number trickle-line">05</p>
                           <h1 className="trickle-line">Swayam Pendgaonkar</h1>
                           <p className="section-copy trickle-line">
-                            The next part of the journey has not been written yet. Open to thoughtful
-                            conversations on systems, AI, and product engineering.
+                            Open to full-time software engineering, applied AI, and forward-deployed roles
+                            in Bengaluru or remote from India. Also open to product ownership and discussing
+                            relocation for the right role.
                           </p>
                           <div className="project-detail-grid trickle-line">
                             <article>
@@ -662,12 +684,14 @@ function App() {
                               <h2>{project.name}</h2>
                               <p>{project.oneLiner}</p>
                               <p>{project.details}</p>
-                              <button
-                                className="section-button"
-                                onClick={() => openProjectRepo(project.repo)}
-                              >
-                                Link
-                              </button>
+                              {project.repo && (
+                                <button
+                                  className="section-button"
+                                  onClick={() => openProjectRepo(project.repo!)}
+                                >
+                                  Link
+                                </button>
+                              )}
                             </article>
                           ))}
                         </div>

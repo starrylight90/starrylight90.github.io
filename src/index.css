@@ -100,10 +100,17 @@ button {
   font-size: 14px;
   cursor: pointer;
   transition: color 0.3s ease;
+  text-decoration: none;
 }
 
 .cta-button:hover {
   color: #fff2d4;
+}
+
+.cta-button:focus-visible {
+  outline: 2px solid var(--gold-bright);
+  outline-offset: 4px;
+  border-radius: 2px;
 }
 
 .scene-shell {

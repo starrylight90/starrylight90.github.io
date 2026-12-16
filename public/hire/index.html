@@ -1,194 +1,204 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Swayam Pendgaonkar | Technical Partner</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@400;500;600&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-<style>
-:root{
---bg:#edeee7;--paper:#fbfbf8;--border:#dbdcd1;--text:#20241f;--dim:#5b6459;--accent:#2f5d48;
-}
-*{margin:0;padding:0;box-sizing:border-box}
-body{background:var(--bg);color:var(--text);font-family:"Public Sans",sans-serif;line-height:1.7}
-.wrap{max-width:900px;margin:auto;padding:0 28px}
-header{padding:32px 0;border-bottom:1px solid var(--border)}
-.brand{font:500 28px Fraunces,serif}
-.tag{color:var(--dim);margin-top:4px}
-section{padding:64px 0;border-bottom:1px solid var(--border)}
-h1,h2,h3{font-family:Fraunces,serif;font-weight:500}
-h1{font-size:48px;max-width:700px;line-height:1.15}
-.lead{margin:24px 0;color:var(--dim);max-width:620px;font-size:18px}
-.btn{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;padding:14px 24px;border-radius:6px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;margin-top:30px}
-.card{background:var(--paper);padding:22px;border:1px solid var(--border);border-radius:10px}
-.card h3{margin-bottom:8px}
-ul{padding-left:18px}
-li{margin:8px 0}
-.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:18px}
-.stat{background:var(--paper);padding:24px;border:1px solid var(--border);text-align:center;border-radius:10px}
-.num{font:500 40px Fraunces,serif;color:var(--accent)}
-footer{text-align:center;padding:70px 0}
-.small{color:var(--dim)}
-a{color:inherit}
-.contact-form{max-width:480px;margin:32px auto 0;text-align:left;background:var(--paper);border:1px solid var(--border);border-radius:10px;padding:26px}
-.contact-form label{display:block;font-size:13px;color:var(--dim);margin-bottom:6px}
-.contact-form input,.contact-form textarea{width:100%;padding:11px 12px;margin-bottom:16px;border:1px solid var(--border);border-radius:6px;font-family:"Public Sans",sans-serif;font-size:14px;background:#fff;color:var(--text)}
-.contact-form textarea{resize:vertical;min-height:90px}
-.contact-form button{background:var(--accent);color:#fff;border:none;padding:13px 22px;border-radius:6px;font-size:14.5px;font-family:"Public Sans",sans-serif;cursor:pointer}
-.or-divider{text-align:center;color:var(--dim);font-size:13px;margin:26px 0 6px}
-</style>
-</head>
-<body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Swayam Pendgaonkar is a Bengaluru-based software engineer building backend systems, applied AI workflows, and production products."
+    />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="theme-color" content="#f5f4ef" />
+    <title>Swayam Pendgaonkar | Software Engineer · Applied AI</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,500;6..72,600&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        color-scheme: light;
+        --bg: #f5f4ef;
+        --paper: #fffefa;
+        --ink: #20231f;
+        --muted: #60665d;
+        --line: #dddcd3;
+        --accent: #315b49;
+        --accent-soft: #e5eee7;
+      }
 
-<header>
-<div class="wrap">
-<div class="brand">Swayam Pendgaonkar</div>
-<div class="tag">Independent Software Engineer • Technical Partner for Small Businesses</div>
-</div>
-</header>
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font: 16px/1.65 "DM Sans", sans-serif;
+      }
+      a { color: var(--accent); text-underline-offset: 3px; }
+      a:focus-visible { outline: 3px solid #9c6a32; outline-offset: 3px; }
+      .wrap { width: min(100% - 40px, 980px); margin: 0 auto; }
+      .topbar { padding: 24px 0; border-bottom: 1px solid var(--line); }
+      .topbar-inner { display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+      .brand { color: var(--ink); font-weight: 700; text-decoration: none; }
+      .top-link { font-size: 14px; font-weight: 600; }
+      .hero { padding: clamp(64px, 10vw, 112px) 0 82px; }
+      .eyebrow { margin: 0 0 16px; color: var(--accent); font-size: 13px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
+      h1, h2, h3 { font-family: "Newsreader", Georgia, serif; font-weight: 500; }
+      h1 { max-width: 780px; margin: 0; font-size: clamp(42px, 7vw, 72px); line-height: 1.04; letter-spacing: -.035em; }
+      .intro { max-width: 690px; margin: 24px 0 0; color: var(--muted); font-size: clamp(18px, 2.2vw, 21px); }
+      .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
+      .button { display: inline-flex; min-height: 48px; align-items: center; justify-content: center; padding: 11px 18px; border: 1px solid var(--accent); border-radius: 6px; color: var(--accent); font-weight: 700; text-decoration: none; }
+      .button.primary { background: var(--accent); color: #fff; }
+      section { padding: 58px 0; border-top: 1px solid var(--line); }
+      h2 { margin: 0; font-size: clamp(30px, 4vw, 42px); letter-spacing: -.02em; }
+      .section-intro { max-width: 700px; margin: 12px 0 28px; color: var(--muted); }
+      .metrics { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; }
+      .metric, .card { background: var(--paper); border: 1px solid var(--line); border-radius: 9px; }
+      .metric { min-height: 148px; padding: 20px; }
+      .metric strong { display: block; color: var(--accent); font: 600 clamp(28px, 4vw, 38px)/1.15 "Newsreader", Georgia, serif; }
+      .metric span { display: block; margin-top: 10px; color: var(--muted); font-size: 14px; line-height: 1.5; }
+      .note { max-width: 760px; margin: 22px 0 0; color: var(--muted); font-size: 14px; }
+      .cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin-top: 26px; }
+      .card { padding: 22px; }
+      .card h3 { margin: 0; font-size: 25px; }
+      .card p { margin: 9px 0 0; color: var(--muted); font-size: 14px; }
+      .experience { display: grid; gap: 14px; margin-top: 26px; }
+      .experience .card { display: grid; grid-template-columns: 210px 1fr; gap: 20px; align-items: start; }
+      .experience h3 { font-size: 23px; }
+      .experience p { margin: 0; color: var(--muted); }
+      .contact { display: flex; flex-wrap: wrap; gap: 12px 24px; margin-top: 18px; }
+      footer { padding: 28px 0 42px; color: var(--muted); font-size: 13px; }
 
-<section>
-<div class="wrap">
-<h1>One person to build it, fix it, automate it, and keep it running.</h1>
-<p class="lead">
-I help growing businesses across the US and Europe with websites, software, IT improvements,
-AI automation and ongoing technical support without the cost of hiring a full engineering team.
-</p>
-<a class="btn" href="mailto:Swayam.pendgaonkar@gmail.com">Let's Talk</a>
-</div>
-</section>
+      @media (max-width: 760px) {
+        .metrics { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+        .cards { grid-template-columns: 1fr; }
+        .experience .card { grid-template-columns: 1fr; gap: 6px; }
+      }
+      @media (max-width: 440px) {
+        .wrap { width: min(100% - 28px, 980px); }
+        .topbar { padding: 18px 0; }
+        .top-link { font-size: 13px; }
+        .metrics { gap: 9px; }
+        .metric { min-height: 136px; padding: 15px; }
+        .metric span { font-size: 13px; }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="wrap topbar-inner">
+        <a class="brand" href="/">Swayam Pendgaonkar</a>
+        <a class="top-link" href="/Swayam_Pendgaonkar_Resume_SoftwareEngineer.pdf">View résumé</a>
+      </div>
+    </header>
 
-<section>
-<div class="wrap">
-<h2>When companies usually reach out</h2>
-<div class="grid">
-<div class="card">
-<ul>
-<li>Your website feels outdated.</li>
-<li>You need a customer portal or internal software.</li>
-<li>Too many manual tasks waste staff time.</li>
-<li>Your software keeps breaking.</li>
-</ul>
-</div>
-<div class="card">
-<ul>
-<li>You want AI that solves real business problems.</li>
-<li>Your systems don't talk to each other.</li>
-<li>Your IT team needs extra capacity.</li>
-<li>You need someone who can simply own the technical work.</li>
-</ul>
-</div>
-</div>
-</div>
-</section>
+    <main>
+      <div class="wrap">
+        <section class="hero" style="border-top: 0">
+          <p class="eyebrow">Software Engineer · Applied AI · Bengaluru, India</p>
+          <h1>I build production software for complex, real-world workflows.</h1>
+          <p class="intro">
+            I own work from understanding the problem through backend design, implementation, and production delivery.
+            I'm exploring Software Engineer, Applied AI Engineer, and Forward Deployed Engineer roles in Bengaluru
+            or remote from India, and I'm open to relocation.
+          </p>
+          <div class="actions">
+            <a class="button primary" href="mailto:swayam.pendgaonkar@gmail.com?subject=Engineering%20opportunity%20%E2%80%94%20Swayam%20Pendgaonkar">Get in touch</a>
+            <a class="button" href="/Swayam_Pendgaonkar_Resume_SoftwareEngineer.pdf">View résumé</a>
+            <a class="button" href="https://linkedin.com/in/skp2208" target="_blank" rel="noopener noreferrer">LinkedIn profile</a>
+          </div>
+        </section>
 
-<section>
-<div class="wrap">
-<h2>What I do</h2>
-<div class="grid">
-<div class="card">
-<h3>Build</h3>
-<p>Websites, business software, mobile apps, customer portals and internal tools.</p>
-</div>
-<div class="card">
-<h3>Improve</h3>
-<p>Performance, cloud infrastructure, maintenance, security, bug fixing and modernization.</p>
-</div>
-<div class="card">
-<h3>Automate</h3>
-<p>AI assistants, phone agents, appointment booking, CRM integrations, document search and workflow automation.</p>
-</div>
-<div class="card">
-<h3>Support</h3>
-<p>Monthly retainers, ongoing maintenance, technical advice and project delivery.</p>
-</div>
-</div>
-</div>
-</section>
+        <section aria-labelledby="evidence-title">
+          <h2 id="evidence-title">Production work, with evidence</h2>
+          <p class="section-intro">
+            At Maersk, I shipped Phase 1 of a greenfield workflow automation platform to production.
+            Its savings estimates are forecasts, not realized results.
+          </p>
+          <div class="metrics">
+            <article class="metric"><strong>60K–100K</strong><span>Plain-text replies processed monthly by a production AI workflow</span></article>
+            <article class="metric"><strong>~150×</strong><span>Faster high-frequency SQL query: 52 ms to 0.35 ms</span></article>
+            <article class="metric"><strong>1M+</strong><span>Records processed per run in a logistics backend module</span></article>
+            <article class="metric"><strong>90% → 98%</strong><span>Data availability after a device-to-cloud parser redesign</span></article>
+          </div>
+          <p class="note">
+            The email workflow processes expected plain-text business replies and updates an internal system;
+            it cannot send email or take actions in other systems.
+          </p>
+        </section>
 
-<section>
-<div class="wrap">
-<h2>Typical projects</h2>
-<div class="grid">
-<div class="card"><ul>
-<li>Company websites</li>
-<li>Client dashboards</li>
-<li>Internal staff tools</li>
-<li>Reporting systems</li>
-<li>Cloud migrations</li>
-<li>API integrations</li>
-</ul></div>
-<div class="card"><ul>
-<li>Appointment booking</li>
-<li>AI document search</li>
-<li>Email automation</li>
-<li>Business process automation</li>
-<li>Software maintenance</li>
-<li>Technical troubleshooting</li>
-</ul></div>
-</div>
-</div>
-</section>
+        <section aria-labelledby="work-title">
+          <h2 id="work-title">How I contribute</h2>
+          <div class="cards">
+            <article class="card">
+              <h3>Backend &amp; systems</h3>
+              <p>Production services, data pipelines, distributed systems, performance, and reliability.</p>
+            </article>
+            <article class="card">
+              <h3>Applied AI</h3>
+              <p>AI workflows integrated into software systems, with clear boundaries and operational safeguards.</p>
+            </article>
+            <article class="card">
+              <h3>Product delivery</h3>
+              <p>Turn ambiguous operational needs into working software in close collaboration with stakeholders.</p>
+            </article>
+          </div>
+        </section>
 
-<section>
-<div class="wrap">
-<h2>A few numbers</h2>
-<div class="stats">
-<div class="stat"><div class="num">150×</div><div>Database performance improvement</div></div>
-<div class="stat"><div class="num">1M+</div><div>Records processed</div></div>
-<div class="stat"><div class="num">80%</div><div>Automated test coverage</div></div>
-<div class="stat"><div class="num">18%</div><div>Increase in daily active users</div></div>
-</div>
-</div>
-</section>
+        <section aria-labelledby="experience-title">
+          <h2 id="experience-title">Experience</h2>
+          <div class="experience">
+            <article class="card">
+              <h3>A.P. Moller – Maersk</h3>
+              <p>Associate Software Engineer · Production backend systems and workflow automation for logistics.</p>
+            </article>
+            <article class="card">
+              <h3>Science to People</h3>
+              <p>Part-time Technical Project Manager · Coordinated delivery of a healthcare RAG and diagnostic platform.</p>
+            </article>
+            <article class="card">
+              <h3>Project Human City</h3>
+              <p>Progressed from Software Engineering Intern to CTO · Led engineering delivery for sustainability products.</p>
+            </article>
+          </div>
+        </section>
 
-<section>
-<div class="wrap">
-<h2>Background</h2>
-<p class="lead">
-I've worked with teams in India, the United States and Canada, collaborating across time zones and delivering production software for logistics, nonprofits and startups.
-</p>
-<div class="grid">
-<div class="card"><strong>A.P. Moller - Maersk</strong><br>Backend systems for global logistics.</div>
-<div class="card"><strong>Science to People (Boston, USA)</strong><br>AI-powered healthcare platform.</div>
-<div class="card"><strong>Project Human City (Toronto, Canada)</strong><br>CTO.</div>
-</div>
-</div>
-</section>
+        <section aria-labelledby="projects-title">
+          <h2 id="projects-title">Selected projects</h2>
+          <div class="cards">
+            <article class="card">
+              <h3>Distill</h3>
+              <p>An OpenAI-compatible gateway for caching, prompt compression, and cost-aware model routing.</p>
+              <p><a href="https://github.com/starrylight90/distill" target="_blank" rel="noopener noreferrer">View project</a></p>
+            </article>
+            <article class="card">
+              <h3>Ledger</h3>
+              <p>An event-driven order processing platform with saga compensations, retries, and dead-letter queues.</p>
+              <p><a href="https://github.com/starrylight90/ledger" target="_blank" rel="noopener noreferrer">View project</a></p>
+            </article>
+            <article class="card">
+              <h3>More work</h3>
+              <p>Distributed messaging, URL shortener, and local-first file tools.</p>
+              <p><a href="https://github.com/starrylight90" target="_blank" rel="noopener noreferrer">Browse GitHub</a></p>
+            </article>
+          </div>
+        </section>
 
-<section>
-<div class="wrap">
-<h2>How we work together</h2>
-<div class="grid">
-<div class="card"><strong>1.</strong><br>We discuss the problem.</div>
-<div class="card"><strong>2.</strong><br>Agree on priorities.</div>
-<div class="card"><strong>3.</strong><br>I build, improve or maintain.</div>
-<div class="card"><strong>4.</strong><br>Continue month-to-month if it makes sense.</div>
-</div>
-</div>
-</section>
+        <section aria-labelledby="contact-title">
+          <h2 id="contact-title">Let’s talk about the work</h2>
+          <p class="section-intro">For Software Engineer, Applied AI Engineer, Forward Deployed Engineer, or adjacent product engineering roles:</p>
+          <div class="contact">
+            <a href="mailto:swayam.pendgaonkar@gmail.com">swayam.pendgaonkar@gmail.com</a>
+            <a href="https://linkedin.com/in/skp2208" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <a href="https://github.com/starrylight90" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a href="/">Portfolio home</a>
+          </div>
+        </section>
+      </div>
+    </main>
 
-<footer>
-<div class="wrap">
-<h2>Let's solve the next problem.</h2>
-<p><strong>Available for projects, retainers and ongoing support.</strong></p>
-
-
-<div class="or-divider">Reach out directly</div>
-
-<p class="small" style="margin-top:10px">
-USD • EUR • GBP<br><br>
-<a href="mailto:Swayam.pendgaonkar@gmail.com">Swayam.pendgaonkar@gmail.com</a><br>
-+91 8793314454<br>
-<a href="https://linkedin.com/in/skp2208">LinkedIn</a> ·
-<a href="https://github.com/starrylight90">GitHub</a> ·
-<a href="https://starrylight90.github.io">Portfolio</a>
-</p>
-</div>
-</footer>
-
-</body>
+    <footer><div class="wrap">Swayam Pendgaonkar · Bengaluru, India</div></footer>
+  </body>
 </html>
